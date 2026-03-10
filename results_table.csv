@@ -1,0 +1,6 @@
+Metric,Rule-Based Model,spaCy Baseline
+Amount Accuracy (%),100.0,100.0
+Date Accuracy (%),0.0,57.9
+Category Accuracy (%),84.2,84.2
+Overall Accuracy (%),61.4,80.7
+Test Samples,19,19

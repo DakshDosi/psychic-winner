@@ -1,0 +1,211 @@
+[
+  {
+    "text": "water purifier filter change 650 this week",
+    "amount": "650",
+    "date": "2026-03-01",
+    "category": "utilities",
+    "item": "water",
+    "true_amount": "650",
+    "true_date": "this week",
+    "true_category": "utilities",
+    "true_item": "water purifier"
+  },
+  {
+    "text": "took auto for airport 850 rupees on tuesday",
+    "amount": "850",
+    "date": "2026-02-24",
+    "category": "transport",
+    "item": "auto",
+    "true_amount": "850",
+    "true_date": "tuesday",
+    "true_category": "transport",
+    "true_item": "auto"
+  },
+  {
+    "text": "bought drawing sheets 120 for college",
+    "amount": "120",
+    "date": null,
+    "category": "education",
+    "item": "college",
+    "true_amount": "120",
+    "true_date": "today",
+    "true_category": "education",
+    "true_item": "stationery"
+  },
+  {
+    "text": "canteen lunch bill 160 today afternoon",
+    "amount": "160",
+    "date": "2026-03-01",
+    "category": "food",
+    "item": "lunch",
+    "true_amount": "160",
+    "true_date": "today",
+    "true_category": "food",
+    "true_item": "canteen lunch"
+  },
+  {
+    "text": "paid 5500 for laptop service last week",
+    "amount": "5500",
+    "date": "2026-02-22",
+    "category": "electronics",
+    "item": "laptop",
+    "true_amount": "5500",
+    "true_date": "last week",
+    "true_category": "electronics",
+    "true_item": "laptop service"
+  },
+  {
+    "text": "bought perfume 1200 on anniversary",
+    "amount": "1200",
+    "date": null,
+    "category": "shopping",
+    "item": "perfume",
+    "true_amount": "1200",
+    "true_date": "yesterday",
+    "true_category": "personal care",
+    "true_item": "perfume"
+  },
+  {
+    "text": "tea pakoda combo 65 rupees this evening",
+    "amount": "65",
+    "date": null,
+    "category": "food",
+    "item": "tea",
+    "true_amount": "65",
+    "true_date": "today",
+    "true_category": "food",
+    "true_item": "tea and snacks"
+  },
+  {
+    "text": "road trip fuel 1800 last weekend",
+    "amount": "1800",
+    "date": null,
+    "category": "transport",
+    "item": "fuel",
+    "true_amount": "1800",
+    "true_date": "last weekend",
+    "true_category": "transport",
+    "true_item": "fuel"
+  },
+  {
+    "text": "online shopping clothes 2300 this week",
+    "amount": "2300",
+    "date": "2026-03-01",
+    "category": "shopping",
+    "item": "clothes",
+    "true_amount": "2300",
+    "true_date": "this week",
+    "true_category": "shopping",
+    "true_item": "clothes"
+  },
+  {
+    "text": "breakfast at hotel 420 this morning",
+    "amount": "420",
+    "date": null,
+    "category": "food",
+    "item": "breakfast",
+    "true_amount": "420",
+    "true_date": "today",
+    "true_category": "food",
+    "true_item": "breakfast"
+  },
+  {
+    "text": "paid parking challan 500 yesterday",
+    "amount": "500",
+    "date": "2026-02-28",
+    "category": "transport",
+    "item": "parking",
+    "true_amount": "500",
+    "true_date": "yesterday",
+    "true_category": "transport",
+    "true_item": "challan"
+  },
+  {
+    "text": "bought voltage stabilizer 2200 on monday",
+    "amount": "2200",
+    "date": "2026-02-23",
+    "category": "electronics",
+    "item": "stabilizer",
+    "true_amount": "2200",
+    "true_date": "monday",
+    "true_category": "electronics",
+    "true_item": "stabilizer"
+  },
+  {
+    "text": "pharmacy bill 390 rupees today",
+    "amount": "390",
+    "date": "2026-03-01",
+    "category": "utilities",
+    "item": "bill",
+    "true_amount": "390",
+    "true_date": "today",
+    "true_category": "health",
+    "true_item": "pharmacy"
+  },
+  {
+    "text": "birthday gift purchase 1500 last saturday",
+    "amount": "1500",
+    "date": null,
+    "category": "shopping",
+    "item": "gift",
+    "true_amount": "1500",
+    "true_date": "last saturday",
+    "true_category": "shopping",
+    "true_item": "gift"
+  },
+  {
+    "text": "yearly domain renewal 1800 this month",
+    "amount": "1800",
+    "date": "2026-03-01",
+    "category": "office",
+    "item": "domain",
+    "true_amount": "1800",
+    "true_date": "this month",
+    "true_category": "office",
+    "true_item": "domain"
+  },
+  {
+    "text": "snacks from vending machine 45 today",
+    "amount": "45",
+    "date": "2026-03-01",
+    "category": "food",
+    "item": "snacks",
+    "true_amount": "45",
+    "true_date": "today",
+    "true_category": "food",
+    "true_item": "snacks"
+  },
+  {
+    "text": "school books purchased 1100 last week",
+    "amount": "1100",
+    "date": "2026-02-22",
+    "category": "education",
+    "item": "school",
+    "true_amount": "1100",
+    "true_date": "last week",
+    "true_category": "education",
+    "true_item": "books"
+  },
+  {
+    "text": "cold drink and chips 85 this afternoon",
+    "amount": "85",
+    "date": null,
+    "category": "food",
+    "item": "drink",
+    "true_amount": "85",
+    "true_date": "today",
+    "true_category": "food",
+    "true_item": "cold drink"
+  },
+  {
+    "text": "wifi router bought 1799 on thursday",
+    "amount": "1799",
+    "date": "2026-02-26",
+    "category": "utilities",
+    "item": "wifi",
+    "true_amount": "1799",
+    "true_date": "thursday",
+    "true_category": "electronics",
+    "true_item": "wifi router"
+  }
+]
